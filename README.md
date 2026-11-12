@@ -16,7 +16,8 @@
 [![ML Paradigms](https://img.shields.io/badge/AI%2FML-Isolation%20Forest%20%7C%20IoT%20Analytics-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
 [![Capture Pipeline](https://img.shields.io/badge/Capture-libpcap%20%7C%20Zero--Copy%20Ring-darkgreen)](https://www.tcpdump.org/)
 [![Distributed Comms](https://img.shields.io/badge/Messaging-MQTT%20%7C%20Mosquitto-3C5280?logo=eclipse-mosquitto&logoColor=white)](https://mosquitto.org/)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#-contributing)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#-contributing)<br>
+[![Sponsor SagarBiswas-MultiHAT on Polar.sh](https://img.shields.io/badge/Sponsor-Polar.sh-0062FF?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://buy.polar.sh/polar_cl_I7DT5UQNUs1Qjb4VrFYOiRA2nkb3RVVUJCnjr3o5SGK)
 
 <br>
 
@@ -29,6 +30,7 @@
 [Monorepo Structure](#-repository-layout) •
 [Roadmap](#-unified-research--implementation-roadmap) •
 [Documentation Index](#-documentation-index) •
+[Support MultiHAT Open-Source](#-support-multihat-open-source) •
 [Citation & License](#-citation-license--academic-integrity)
 
 </div>
@@ -303,6 +305,16 @@ IoT-IDS-Research-Proposals/
 | **BF-IDS Technical Proposal** | Markdown | Complete multi-engine and distributed design (Generation 2) | [Read Proposal](BF-IDS_Project_Proposal/BF-IDS_Project_Proposal.md) |
 | **BF-IDS Visual Assets** | PNG Schematics | High-resolution architectural diagrams | [View Assets](BF-IDS_Project_Proposal/assets/) |
 | **PPFL-IoT-IDS Research Note** | Markdown | Conceptual formulation (Generation 3) | [Read Draft](PPFL-IoT-IDS_Research_Proposal/PPFL-IoT-IDS_Research_Proposal.md) |
+
+---
+
+## 💙 Support MultiHAT Open-Source
+
+If you find this project useful in your workflow, development, or security research, consider supporting **SagarBiswas-MultiHAT** in its ongoing maintenance and future updates (supports both One-Time and Monthly backing):
+
+[![Support on Polar.sh](https://img.shields.io/badge/Support%20on-Polar.sh-0062FF?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://buy.polar.sh/polar_cl_I7DT5UQNUs1Qjb4VrFYOiRA2nkb3RVVUJCnjr3o5SGK)
+[![Portfolio](https://img.shields.io/badge/Portfolio-sagarbiswas.multihat.dev-2563EB?style=for-the-badge&logo=todoist&logoColor=white)](https://sagarbiswas.multihat.dev/)
+[![Agency](https://img.shields.io/badge/Agency-multihat.dev-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://multihat.dev)
 
 ---
 
